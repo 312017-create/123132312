@@ -1,0 +1,250 @@
+
+@import url('https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&display=swap');
+font-family: "LXGW WenKai Mono TC", monospace;
+
+
+
+.contact-main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 40px;
+}
+
+/* 標題 */
+.contact-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-title h1 {
+  font-size: 36px;
+  color: #29659a;
+}
+
+/* 表單 */
+.contact-form form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row.half {
+  width: calc(500% - 15px);
+}
+
+.form-row.full {
+  width: 100%;
+}
+
+label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #5282a9;
+  font-size: 15px;
+  font-family: "LXGW WenKai Mono TC", monospace;
+}
+
+.radio-group {
+  margin-bottom: 8px;
+}
+
+/* 送出按鈕 */
+.submit {
+  display: flex;
+  justify-content: flex-start;
+}
+
+button {
+  background: linear-gradient(135deg, #313c65, #a3c9e0);
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "LXGW WenKai Mono TC", monospace;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* 滑鼠撲克牌特效 */
+.card {
+  position: fixed;
+  pointer-events: none;
+  font-size: 20px;
+  animation: float 1.2s linear forwards;
+}
+
+@keyframes float {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-60px) scale(1.5);
+  }
+}
+.mouse-effect {
+  position: fixed;
+  pointer-events: none; /* 不影響表單點擊 */
+  z-index: 9999;
+  position: fixed;
+  color: #ffffff;
+  text-shadow:
+    0 0 6px rgba(0, 0, 0, 0.8),
+    0 0 12px rgba(255, 255, 255, 0.6);
+
+  transform: translate(-50%, -50%);
+  animation: pokerFloat 1.2s ease-out forwards;
+}
+
+@keyframes pokerFloat {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -90px) scale(1.6) rotate(180deg);
+  }
+}
+
+
+/* ==================== RWD 響應式設計 ==================== */
+
+/* 平板尺寸 (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .contact-main {
+        padding: 50px 30px;
+    }
+    
+    .contact-title h1 {
+        font-size: 32px;
+    }
+    
+    .contact-form form {
+        gap: 25px;
+    }
+    
+    input, select, textarea {
+        padding: 11px;
+        font-size: 14px;
+    }
+    
+    button {
+        padding: 13px 26px;
+        font-size: 15px;
+    }
+}
+
+/* 平板直向和大手機 (481px - 768px) */
+@media screen and (max-width: 768px) {
+    .contact-main {
+        padding: 40px 20px;
+    }
+    
+    .contact-title {
+        margin-bottom: 30px;
+    }
+    
+    .contact-title h1 {
+        font-size: 28px;
+    }
+    
+    .contact-form form {
+        gap: 20px;
+    }
+    
+    .form-row.half {
+        width: 100%;
+    }
+    
+    input, select, textarea {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    button {
+        padding: 12px 24px;
+        font-size: 15px;
+        width: 100%;
+    }
+    
+    .submit {
+        justify-content: center;
+    }
+    
+    .mouse-effect {
+        font-size: 18px;
+    }
+}
+
+/* 手機尺寸 (最大 480px) */
+@media screen and (max-width: 480px) {
+    .contact-main {
+        padding: 30px 15px;
+    }
+    
+    .contact-title {
+        margin-bottom: 25px;
+    }
+    
+    .contact-title h1 {
+        font-size: 24px;
+    }
+    
+    .contact-form form {
+        gap: 18px;
+    }
+    
+    .form-row.half {
+        width: 100%;
+    }
+    
+    label {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+    
+    input, select, textarea {
+        padding: 10px;
+        font-size: 13px;
+    }
+    
+    textarea {
+        min-height: 120px;
+    }
+    
+    button {
+        padding: 12px 20px;
+        font-size: 14px;
+        width: 100%;
+    }
+    
+    .submit {
+        justify-content: center;
+    }
+    
+    .mouse-effect {
+        font-size: 16px;
+    }
+    
+    .card {
+        font-size: 16px;
+    }
+}

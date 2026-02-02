@@ -1,0 +1,120 @@
+
+
+.kaito-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+  background: #ffffffb8;
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.kaito-section:hover {
+  transform: translateY(-6px);
+}
+
+/* 文字區 */
+.kaito-section .text {
+  flex: 1;
+}
+
+.kaito-section h2 {
+  font-size: 26px;
+  margin-bottom: 14px;
+  color: #1f2d3d;
+}
+
+.kaito-section p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* 圖片區 */
+.kaito-section .image {
+  flex: 1;
+}
+
+.kaito-section img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 交錯排列 */
+.kaito-section.reverse {
+  flex-direction: row-reverse;
+}
+
+/* 響應式 */
+@media (max-width: 768px) {
+  .kaito-section,
+  .kaito-section.reverse {
+    flex-direction: column;
+  }
+}
+
+/* ==================== 增強 RWD 響應式設計 ==================== */
+
+/* 平板尺寸 (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .kaito-section {
+        gap: 30px;
+        padding: 25px;
+        margin-bottom: 40px;
+    }
+    
+    .kaito-section h2 {
+        font-size: 24px;
+    }
+    
+    .kaito-section p {
+        font-size: 15px;
+    }
+}
+
+/* 平板直向和大手機 (481px - 768px) */
+@media screen and (max-width: 768px) {
+    .kaito-section {
+        gap: 20px;
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+    
+    .kaito-section h2 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+    
+    .kaito-section p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}
+
+/* 手機尺寸 (最大 480px) */
+@media screen and (max-width: 480px) {
+    .kaito-section {
+        gap: 15px;
+        padding: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .kaito-section h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    
+    .kaito-section p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+    
+    .kaito-section img {
+        border-radius: 10px;
+    }
+}

@@ -1,0 +1,266 @@
+hr{
+    margin: 20px 0;
+}
+.box1_img img{
+    width: 100%;
+}
+.box1_txt{
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+}
+.box1_txt p{
+    width: 50%;
+    margin-right: 20px;
+}
+.box1_txt img{
+    width: 50%;
+}
+.box2{
+    display: flex;
+    flex-wrap: wrap;
+}
+.box2b{
+    background-color: rgb(197, 226, 254);
+    width: 46%;
+    margin: 2%;
+}
+.box2b div{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    overflow: hidden;
+    margin-top: 30px;
+    border-radius: 200px;
+    position: relative;
+}
+.box2b img{
+    width: 200%;
+    position: absolute;
+    /* top: -30px;
+    left: -90px; */
+    /*自行調整位置*/
+}
+.box2b:nth-of-type(1) img{
+    width: 180%;
+    position: absolute;
+    top: -30px;
+    left: -80px;
+    /*自行調整大小位置*/
+}
+.box2b:nth-of-type(2) img{
+    width: 120%;
+    position: absolute;
+    top: 0px;
+    left: -20px;
+     /*自行調整大小位置*/
+}
+.box2b:nth-of-type(3) img{
+    width: 150%;
+    position: absolute;
+    top: -20px;
+    left: -70px;
+     /*自行調整大小位置*/
+}
+.box2b:nth-of-type(4) img{
+    width: 220%;
+    position: absolute;
+    top: 0px;
+    left: -120px;
+     /*自行調整大小位置*/
+}
+.box2b p{
+    margin: 20px 0;
+    text-align:center;
+}
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+p{
+    color: rgb(0, 0, 0);
+}
+h1{
+    color: rgb(0, 0, 0);
+}
+header{
+    margin: auto;
+    width: 80%;
+    height: 200px;
+    background-color: #81b3f5;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+nav ul{
+    margin-top: 30px;
+    display: flex;
+}
+nav ul li{
+    margin: 0 30px;
+    font-size: 1.2em;
+    list-style: none;
+}
+#box1{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    text-align: center; /* 水平置中 */
+    
+}
+#photo{
+    width: 100px;
+    height: 100px;
+    background-color: #000000;
+    border-radius: 130px;
+    margin: auto;
+    margin-top: 30px;
+    border: 10px #0e0e69 solid;
+
+    overflow: hidden;
+}
+#photo img{
+    width: 150px;
+    position: relative;
+    top: ;
+    bottom: 2px;
+    left: ;
+    right: 36px;
+}
+
+/* ==================== RWD 響應式設計 ==================== */
+
+/* 平板尺寸 (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .box1_txt {
+        flex-direction: column;
+    }
+    
+    .box1_txt p,
+    .box1_txt img {
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    .box2b {
+        width: 46%;
+    }
+}
+
+/* 平板直向和大手機 (481px - 768px) */
+@media screen and (max-width: 768px) {
+    .box1_txt {
+        flex-direction: column;
+    }
+    
+    .box1_txt p,
+    .box1_txt img {
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    .box2 {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .box2b {
+        width: 90%;
+        margin: 15px 0;
+    }
+    
+    .box2b div {
+        width: 150px;
+        height: 150px;
+        border-radius: 150px;
+        margin-top: 20px;
+    }
+    
+    .box2b:nth-of-type(1) img {
+        width: 180%;
+        top: -20px;
+        left: -60px;
+    }
+    
+    .box2b:nth-of-type(2) img {
+        width: 120%;
+        top: 0px;
+        left: -15px;
+    }
+    
+    .box2b:nth-of-type(3) img {
+        width: 150%;
+        top: -15px;
+        left: -50px;
+    }
+    
+    .box2b:nth-of-type(4) img {
+        width: 220%;
+        top: 0px;
+        left: -90px;
+    }
+}
+
+/* 手機尺寸 (最大 480px) */
+@media screen and (max-width: 480px) {
+    .box1_txt {
+        flex-direction: column;
+    }
+    
+    .box1_txt p,
+    .box1_txt img {
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    .box2 {
+        flex-direction: column;
+    }
+    
+    .box2b {
+        width: 95%;
+        margin: 10px 0;
+    }
+    
+    .box2b div {
+        width: 120px;
+        height: 120px;
+        border-radius: 120px;
+        margin-top: 15px;
+    }
+    
+    .box2b:nth-of-type(1) img {
+        width: 180%;
+        top: -15px;
+        left: -48px;
+    }
+    
+    .box2b:nth-of-type(2) img {
+        width: 120%;
+        top: 0px;
+        left: -12px;
+    }
+    
+    .box2b:nth-of-type(3) img {
+        width: 150%;
+        top: -12px;
+        left: -42px;
+    }
+    
+    .box2b:nth-of-type(4) img {
+        width: 220%;
+        top: 0px;
+        left: -72px;
+    }
+    
+    .box2b p {
+        font-size: 0.9em;
+        margin: 15px 5px;
+    }
+}

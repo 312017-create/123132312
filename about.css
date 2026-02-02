@@ -1,0 +1,372 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+p{
+    color: rgb(0, 0, 0);
+}
+h1{
+    color: rgb(240, 156, 156);
+}
+body{
+    background-color: rgb(225, 241, 255);
+}
+header,aside,main,footer{
+    border-radius: 25px;
+    margin: 30px;
+    box-shadow: 5px 5px 5px 4px #63778bbe;
+}
+aside,main{
+    margin: 30px 15px;
+}
+header{ 
+    margin: auto;
+    width: 80%;
+    height: 200px;
+    background-color: #7fa8dd;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+h1 {
+    /* 確保 h1 在 header 內居中 */
+    margin: 0;
+}
+nav ul{
+    margin-top: 30px;
+    padding: 0; /* 移除 ul 默認的內邊距 */
+    display: flex;
+}
+nav ul li{
+    margin: 0 30px;
+    font-size: 1.2em;
+    list-style: none;
+}
+/* 設置導航鏈接的基本樣式和過渡效果 */
+nav ul li a {
+    color: #000000;
+    text-decoration: none; /* 移除默認下劃線 */
+    position: relative;
+    display: inline-block; /* 允許使用 transform */
+    padding: 5px 0; /* 增加點垂直空間 */
+    /* 應用過渡效果到所有變化 */
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+/* 創建一個用於滑動下劃線的偽元素 */
+nav ul li a::before {
+    content: '';
+    position: absolute;
+    bottom: 0; /* 放在文字下方 */
+    left: 0;
+    width: 100%;
+    height: 2px; /* 下劃線的粗細 */
+    background-color: #1a2353;
+    /* 初始狀態：寬度為零，或者設置 scaleX(0) */
+    transform: scaleX(0); /* 沿 X 軸縮小到 0 */
+    transform-origin: bottom left; /* 從左邊開始動畫 */
+    transition: transform 0.3s ease-in-out; /* 專門為下劃線的動畫設置過渡 */
+}
+
+/* 滑鼠移入 (Hover) 時的動畫效果 */
+nav ul li a:hover {
+    color: #333333; /* 改變文字顏色 */
+    /* 向上平移 5 像素 */
+    transform: translateY(-5px); 
+}
+
+/* 滑鼠移入時，下劃線動畫滑入 */
+nav ul li a:hover::before {
+    transform: scaleX(1); /* 恢復到 100% 寬度 */
+}
+#box1{
+    display: flex;
+    width: 80%;
+    margin: auto;
+}
+#photo{
+    width: 100px;
+    height: 100px;
+    background-color: #000000;
+    border-radius: 130px;
+    margin: auto;
+    margin-top: 30px;
+    border: 10px #476575 solid;
+
+    overflow: hidden;
+}
+#photo img{
+    width: 150px;
+    position: relative;
+    bottom: 20px;
+    right: 25px;
+}
+aside p {
+    text-align: center;
+    margin-top: 20px;
+}
+#a_text{
+    padding: 0 20px;
+    text-align: left;
+}
+main{
+    width: 75%;
+    background-color: #81b9ec;
+    padding: 20px;
+}
+.s1{
+    display: flex;
+    margin: 20px 0;
+    align-items: center;
+}
+.s1 img{
+    width: 50%;
+    display: block;
+}
+.s1:nth-of-type(2){
+    flex-direction: row-reverse;
+}
+.s1:nth-of-type(1) img{
+    margin-right: 20px;
+}
+.s1:nth-of-type(2) img{
+    margin-left: 20px;
+}
+aside{
+    width: 25%;
+    height: 600px;
+    background-color: #82bfe7;
+}
+footer{
+    margin: auto;
+    width: 80%;
+    height: 100px;
+    background-color: #3d628b;
+    padding: 9px 16px 9px 20px;
+}
+.newsDiv{
+    margin: 20px 0;
+    display: flex;
+}
+.newsImg{
+    width: 110px;
+    height: 110px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+}
+.newsDiv:nth-of-type(1) .newsImg{
+    background-image: url(image/08.jpg); 
+    background-position: -19px 0;
+}
+.newsDiv:nth-of-type(2) .newsImg{
+    background-image: url(image/09.jpg);
+    background-position: -15px 0 
+}
+.newsDiv:nth-of-type(3) .newsImg{
+    background-image: url(image/10.jpg); 
+    background-position: -35px 0
+}
+.newsDiv:nth-of-type(4) .newsImg{
+    background-image: url(image/11.jpg); 
+    background-position: -9px 0
+}
+.newsTxt{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 20px;
+    width: 100%;
+}
+.newsTxt button{
+    width: 100px;
+    margin-left: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ==================== RWD 響應式設計 ==================== */
+
+/* 平板尺寸 (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    header {
+        width: 90%;
+        height: auto;
+        padding: 20px 10px;
+    }
+    
+    nav ul li {
+        margin: 0 15px;
+        font-size: 1em;
+    }
+    
+    #box1 {
+        width: 90%;
+    }
+    
+    footer {
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+}
+
+/* 平板直向和大手機 (481px - 768px) */
+@media screen and (max-width: 768px) {
+    header {
+        width: 95%;
+        height: auto;
+        padding: 15px 10px;
+    }
+    
+    h1 {
+        font-size: 1.5em;
+        text-align: center;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 15px;
+    }
+    
+    nav ul li {
+        margin: 5px 10px;
+        font-size: 0.95em;
+    }
+    
+    #box1 {
+        flex-direction: column;
+        width: 95%;
+    }
+    
+    aside {
+        width: 100%;
+        height: auto;
+        margin: 15px 0;
+        padding-bottom: 20px;
+    }
+    
+    main {
+        width: 100%;
+        margin: 15px 0;
+    }
+    
+    .s1 {
+        flex-direction: column !important;
+    }
+    
+    .s1 img {
+        width: 100%;
+        margin: 0 0 15px 0 !important;
+    }
+    
+    .newsDiv {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .newsImg {
+        margin-bottom: 15px;
+    }
+    
+    .newsTxt {
+        margin-left: 0;
+        text-align: center;
+    }
+    
+    .newsTxt button {
+        margin: 10px auto 0;
+    }
+    
+    footer {
+        width: 95%;
+        height: auto;
+        padding: 15px;
+        text-align: center;
+    }
+}
+
+/* 手機尺寸 (最大 480px) */
+@media screen and (max-width: 480px) {
+    header {
+        width: 95%;
+        padding: 10px 5px;
+    }
+    
+    h1 {
+        font-size: 1.2em;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 10px;
+    }
+    
+    nav ul li {
+        margin: 8px 0;
+        font-size: 0.9em;
+    }
+    
+    #box1 {
+        width: 95%;
+    }
+    
+    #photo {
+        width: 80px;
+        height: 80px;
+        border-width: 8px;
+    }
+    
+    #photo img {
+        width: 120px;
+        bottom: 15px;
+        right: 20px;
+    }
+    
+    aside p {
+        font-size: 0.9em;
+        margin-top: 10px;
+    }
+    
+    main {
+        padding: 15px;
+    }
+    
+    main h2 {
+        font-size: 1.3em;
+    }
+    
+    main p {
+        font-size: 0.9em;
+    }
+    
+    .newsDiv h3 {
+        font-size: 1.1em;
+    }
+    
+    .newsImg {
+        width: 90px;
+        height: 90px;
+    }
+    
+    footer {
+        width: 95%;
+        padding: 10px;
+    }
+    
+    footer p {
+        font-size: 0.8em;
+    }
+}

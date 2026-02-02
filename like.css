@@ -1,0 +1,255 @@
+/* 定義藍色系變數 */
+@import url('https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&display=swap');
+:root {
+  --deep-navy: #0a1128;
+  --royal-blue: #034488;
+  --electric-blue: #0077ff;
+  --cyan-light: #ffffff;
+  --glass-blue: rgba(0, 119, 255, 0.1);
+  --text-silver: #e0e6ed;
+}
+
+main{
+  background: radial-gradient(circle at top, #94cfff, #3d628b); /* 漸層星空背景 */
+  min-height: 100vh;
+  color: var(--text-silver);
+  font-family: "LXGW WenKai Mono TC", monospace;
+}
+
+/* 頂部標語 */
+.hero-banner {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.cyan-glow {
+  font-size: 3rem;
+  color: var(--cyan-light);
+  text-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+  letter-spacing: 8px;
+  margin: 10px 0;
+}
+
+.code-name {
+  font-family: monospace;
+  opacity: 0.7;
+  letter-spacing: 2px;
+}
+
+/* 內容區段佈局 */
+.sections-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* 技能區塊樣式 */
+.skill-block {
+  background: var(--glass-blue);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 4px; /* 俐落的方角 */
+  padding: 30px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.skill-block:hover {
+  background: rgba(0, 119, 255, 0.2);
+  border-color: var(--cyan-light);
+  box-shadow: -10px 0 20px rgba(0, 212, 255, 0.1);
+  transform: translateX(10px);
+}
+
+/* 排名標誌 */
+.rank {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--cyan-light);
+  font-style: italic;
+  opacity: 0.5;
+}
+
+.skill-header h2 {
+  color: #fff;
+  margin: 0 0 15px 0;
+  font-size: 1.4rem;
+  border-left: 4px solid var(--cyan-light);
+  padding-left: 15px;
+}
+
+.skill-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+/* 標籤群組 */
+.tag-group {
+  display: flex;
+  gap: 12px;
+}
+
+.tag-group span {
+  font-size: 0.75rem;
+  background: var(--royal-blue);
+  color: var(--cyan-light);
+  padding: 4px 12px;
+  border-radius: 2px;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+}
+
+/* 裝飾線條 */
+.blue-gradient-border {
+  border-image: linear-gradient(to right, var(--cyan-light), transparent) 1;
+}
+
+
+
+/* ==================== RWD 響應式設計 ==================== */
+
+/* 平板尺寸 (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .kid-vault {
+        padding: 50px 15px;
+    }
+    
+    .cyan-glow {
+        font-size: 2.5rem;
+        letter-spacing: 6px;
+    }
+    
+    .skill-block {
+        padding: 25px;
+    }
+    
+    .skill-header h2 {
+        font-size: 1.3rem;
+    }
+    
+    .skill-content p {
+        font-size: 0.95rem;
+    }
+}
+
+/* 平板直向和大手機 (481px - 768px) */
+@media screen and (max-width: 768px) {
+    .kid-vault {
+        padding: 40px 15px;
+    }
+    
+    .hero-banner {
+        margin-bottom: 50px;
+    }
+    
+    .cyan-glow {
+        font-size: 2rem;
+        letter-spacing: 4px;
+    }
+    
+    .code-name {
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+    }
+    
+    .sections-container {
+        gap: 20px;
+    }
+    
+    .skill-block {
+        padding: 20px;
+    }
+    
+    .rank {
+        font-size: 1.2rem;
+        top: 15px;
+        right: 20px;
+    }
+    
+    .skill-header h2 {
+        font-size: 1.2rem;
+        padding-left: 12px;
+        border-left-width: 3px;
+    }
+    
+    .skill-content p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+    
+    .tag-group {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .tag-group span {
+        font-size: 0.7rem;
+        padding: 3px 10px;
+    }
+}
+
+/* 手機尺寸 (最大 480px) */
+@media screen and (max-width: 480px) {
+    .kid-vault {
+        padding: 30px 10px;
+    }
+    
+    .hero-banner {
+        margin-bottom: 40px;
+    }
+    
+    .cyan-glow {
+        font-size: 1.5rem;
+        letter-spacing: 3px;
+    }
+    
+    .code-name {
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+    }
+    
+    .sections-container {
+        gap: 15px;
+    }
+    
+    .skill-block {
+        padding: 15px;
+    }
+    
+    .skill-block:hover {
+        transform: translateX(5px);
+    }
+    
+    .rank {
+        font-size: 1rem;
+        top: 12px;
+        right: 15px;
+    }
+    
+    .skill-header h2 {
+        font-size: 1.1rem;
+        padding-left: 10px;
+        border-left-width: 3px;
+        margin-bottom: 12px;
+    }
+    
+    .skill-content p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+    
+    .tag-group {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .tag-group span {
+        font-size: 0.65rem;
+        padding: 3px 8px;
+    }
+}
